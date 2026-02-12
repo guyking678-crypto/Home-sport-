@@ -1,0 +1,7 @@
+{
+  "name": "Copy of BodyHome Workout",
+  "description": "Application mobile de fitness au poids du corps à domicile, avec suivi personnalisé, exercices guidés et motivation par IA.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
